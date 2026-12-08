@@ -1,0 +1,12 @@
+# BEGIN TERRAFORM MANAGED BLOCK
+"apiVersion": "backstage.io/v1alpha1"
+"kind": "Location"
+"metadata":
+  "annotations":
+    "github.com/project-slug": "LiveRamp/private-join-and-compute"
+    "github.com/team-slug": "LiveRamp/habu-infra-admin"
+  "description": "PAIR"
+  "name": "private-join-and-compute"
+  "tags": []
+"spec": {}
+# END TERRAFORM MANAGED BLOCK
